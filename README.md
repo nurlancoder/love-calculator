@@ -14,11 +14,11 @@ The interface is in Azerbaijani. It is built with plain HTML, CSS and JavaScript
 
 ## How the score works
 
-The score comes from the letters of the two names, not from a random number, so the same input always gives the same result.
+The score comes from the letters of the two names, not from a random number, so the same two names always give the same result, in either order.
 
 1. Both names are lowercased and everything except letters is removed. Azerbaijani letters are supported.
 2. Letters that appear in both names cancel each other out, one for one.
-3. The number of letters left in each name is written side by side. For example, 4 and 3 become 43.
+3. The number of letters left in each name is written side by side, larger number first. For example, 3 and 4 become 43.
 4. If that gives more than two digits, neighbouring digits are added, keeping only the last digit of each sum, until two remain.
 
 If every letter cancels out, the score is 100%.

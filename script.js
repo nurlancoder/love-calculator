@@ -59,7 +59,8 @@
       return 100;
     }
 
-    var digits = String(a.length) + String(b.length);
+    // Larger count first, so the order of the names does not matter.
+    var digits = String(Math.max(a.length, b.length)) + String(Math.min(a.length, b.length));
 
     // Reduce to two digits: sum each adjacent pair, keep remainder mod 10.
     while (digits.length > 2) {
